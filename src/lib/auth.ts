@@ -263,6 +263,8 @@ function readGoogleReturn(): Promise<GoogleResult> | null {
   const q = new URLSearchParams(window.location.search), h = new URLSearchParams(window.location.hash.replace(/^#/, ""));
   const code = q.get("code"), error = q.get("error") ?? h.get("error");
   if (!code && !error) return null;
+  // the MotherCAD app's own Google sign-in ends on /app-login: that code belongs to the app, not to this site
+  if (window.location.pathname.replace(/\/$/, "") === "/app-login") return null;
   let st: { verifier?: string; at?: number } | null = null;
   try { st = JSON.parse(localStorage.getItem(OAUTH) ?? "null"); } catch { /* not ours */ }
   // no Google sign-in was started in this browser just now: the address means something else (an email link)

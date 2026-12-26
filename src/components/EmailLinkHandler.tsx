@@ -8,6 +8,8 @@ import { googleReturn, readEmailLink } from "@/lib/auth";
 export default function EmailLinkHandler() {
   const router = useRouter();
   useEffect(() => {
+    // /app-login belongs to the MotherCAD app's own Google sign-in: what its address carries is not for this site
+    if (window.location.pathname.replace(/\/$/, "") === "/app-login") return;
     // back from Google: the account page shows the result (it asks googleReturn() too and gets the same answer)
     const back = googleReturn();
     if (back) {
