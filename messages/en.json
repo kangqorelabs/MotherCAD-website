@@ -368,6 +368,10 @@
           [
             "Early access",
             "mailto:early"
+          ],
+          [
+            "Privacy Notice",
+            "/privacy"
           ]
         ]
       }
@@ -1514,6 +1518,12 @@
     "errorText": "Go back to MotherCAD and choose Continue with Google again.",
     "badTitle": "Nothing to do here",
     "badText": "MotherCAD opens this page when you choose Continue with Google in its sign-in window."
+  },
+  "privacy": {
+    "title": "Privacy Notice",
+    "intro": "What MotherCAD collects, why, where it is kept, and your rights.",
+    "version": "Version {version}",
+    "plain": "Open as plain text"
   },
   "approve": {
     "title": "Approvals",
