@@ -135,7 +135,7 @@ export async function loadAccount(s: Session) {
 }
 
 /** version of public/legal/privacy.txt; the app has its own copy and kPrivacyVersion (app/account.hpp) */
-export const PRIVACY_VERSION = "v0.1.0";
+export const PRIVACY_VERSION = "v0.1.1";
 
 export type Usage = "personal" | "professional";
 /** employeeNumber may be empty for personal use; professional/company use needs one (the server checks the same) */

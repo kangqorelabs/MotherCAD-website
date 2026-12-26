@@ -1,5 +1,5 @@
 MotherCAD Privacy Notice
-v0.1.0
+v0.1.1
 
 Who we are
 MotherCAD is made by Kangqore. Contact for privacy requests: privacy@mothercad.com
@@ -30,6 +30,14 @@ Why we collect it
 - To contact you about your account (for example confirming your email or resetting your password), using your alternate number if we cannot reach you on your main one
 - To show your name, username and community profile on what you post in the MotherCAD community, as you choose
 We do not sell your data and do not use it for advertising.
+
+Signing in with Google
+You can sign in with your Google account instead of a password (Continue with Google). If you do, Google gives our sign-in provider:
+- Your name
+- Your email address, and whether Google has verified it
+- The web address of your Google profile picture
+- Google's ID number for your account
+This is kept with your account's sign-in record. We use your email address and name to find or create your MotherCAD account, and we use none of it for anything else. We do not receive your Google password, and we do not ask Google for your contacts, your files, your mail or your calendar. We do not send Google any of your MotherCAD data. In the MotherCAD app the Google part happens in your own web browser, so the app never sees your Google password. An account made with Google still needs the same MotherCAD profile as any other account. You can take away MotherCAD's access at any time in your Google Account, under Security, in your connections to third-party apps and services. Google handles what it knows about you under its own privacy policy.
 
 Where it is stored
 On servers in Mumbai, India, run by our provider Supabase. Pictures and videos you post in the community are stored there too. Emails are sent from support@mothercad.com through our email provider, GoDaddy.
